@@ -654,7 +654,7 @@ nav {
 
 /* Dropdown container */
 .dropdown {
-  position: relative;
+  position: absolute;
 }
 
 /* Always show the arrow in all screen sizes */
@@ -691,16 +691,19 @@ nav {
 /* Dropdown links */
 /* Make Home + Arrow inline */
 .dropdown {
-  display: flex;
+  display: block;
   align-items: center;
   gap: 5px;
   position: relative;
 }
 
+
 .dropdown-menu li a {
   display: block;
   padding: 10px 15px;
   color: #333;
+  border-radius: 7px;
+  text-align: center;
 }
 
 .dropdown-menu li a:hover {
@@ -727,6 +730,8 @@ nav {
     display: block;
   }
 }
+
+
 
 
 
